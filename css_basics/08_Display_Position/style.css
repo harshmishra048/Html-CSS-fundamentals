@@ -1,0 +1,11 @@
+/* 08_Display_Position/style.css */
+body{font-family:system-ui;padding:18px;background:#fff}
+.demo{padding:10px;margin:8px 0;border-radius:8px;background:#f8fafc}
+.float{float:left;width:120px;height:80px;background:#fde68a;display:block;margin-right:10px;padding:8px;border-radius:8px}
+.pos-demo{position:relative;height:140px;background:#eef2ff;padding:12px;border-radius:8px}
+.relative{position:relative;top:8px;left:8px;background:#dbeafe;padding:6px;border-radius:6px}
+.absolute{position:absolute;right:12px;bottom:12px;background:#bfdbfe;padding:6px;border-radius:6px}
+.z-demo{position:relative;height:80px}
+.layer{position:absolute;padding:8px;border-radius:6px}
+.a{left:10px;top:6px;z-index:10;background:#fecaca}
+.b{left:40px;top:24px;z-index:20;background:#bbf7d0}

@@ -1,0 +1,39 @@
+/* 13_Pseudo_Classes_Elements/style.css */
+body {
+  font-family: system-ui;
+  padding: 18px;
+  background: #fff;
+}
+.link {
+  display: inline-block;
+  padding: 8px;
+  border-radius: 6px;
+  text-decoration: none;
+  background: #eef2ff;
+}
+.link:hover,
+.link:focus {
+  background: #dbeafe;
+  transform: translateY(-3px);
+  transition: transform 0.18s;
+}
+.menu li:first-child {
+  font-weight: 700;
+}
+.menu li:nth-child(2) {
+  color: #6b7280;
+}
+.menu li:last-child {
+  font-style: italic;
+}
+.quote {
+  padding: 12px;
+  border-left: 4px solid #c7d2fe;
+  background: #fbfbff;
+}
+.quote::before {
+  content: "“";
+  font-size: 28px;
+  margin-right: 6px;
+  color: #93c5fd;
+}

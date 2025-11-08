@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Selectors — Harsh CSS Course</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header id="main-title">Selectors Demo</header>
+  <nav class="nav">
+    <ul>
+      <li><a href="#type">Type</a></li>
+      <li><a href="#class">Class</a></li>
+      <li><a href="#id">ID</a></li>
+    </ul>
+  </nav>
+
+  <section class="card" id="type">
+    <h2>Type selector</h2>
+    <p>Paragraph styled by the <code>p</code> selector.</p>
+  </section>
+
+  <section class="card special" id="id">
+    <h2>Class &amp; ID</h2>
+    <p class="note">This paragraph uses a class. The card also has an id-specific rule.</p>
+  </section>
+
+  <section class="card" id="attributes">
+    <h2>Attribute selector</h2>
+    <input type="text" placeholder="type text" />
+    <a href="mailto:hello@example.com">Mail link</a>
+  </section>
+
+  <footer>
+    <p>Open the CSS file to read comments and examples.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,12 @@
+/* 02_Colors/style.css */
+:root{--brand:#0a74da;--brand-600:#095bb5;--muted:#7b8794}
+body{font-family:system-ui;padding:18px;background:#f8fafc}
+.header{font-size:1.4rem;margin-bottom:12px}
+.palette{display:flex;gap:10px;flex-wrap:wrap}
+.box{padding:16px;border-radius:8px;color:white;min-width:120px;text-align:center}
+.box1{background:#f00}
+.box2{background:#00ff00;color:#111}
+.banner{background:rgb(30,144,255);color:rgba(255,255,255,0.95)}
+.hero{background-image:linear-gradient(90deg,var(--brand),#6dd5ed)}
+.btn{background:var(--brand);color:#fff;padding:10px 14px;border-radius:8px;border:none;cursor:pointer}
+.btn:hover{background:var(--brand-600)}

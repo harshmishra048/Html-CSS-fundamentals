@@ -1,0 +1,7 @@
+/* 05_Margins_Paddings/style.css */
+body{font-family:system-ui;padding:18px;background:#f8fafc}
+.block{margin:1rem 0;padding:1rem;background:#fff;border-radius:8px;border:1px solid #e6eef5}
+.spacing{margin:16px 8px 24px 8px;padding:8px 12px;background:#fff;border-radius:8px}
+.centered{width:720px;margin-left:auto;margin-right:auto;padding:10px;background:#fff;border:1px solid #e6eef5}
+.inline-padded{display:inline-block;padding:6px 10px;background:#e2e8f0;border-radius:6px}
+.pull-up{margin-top:-12px;background:#fff;padding:8px;border-radius:6px}

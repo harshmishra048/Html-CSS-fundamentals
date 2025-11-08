@@ -1,0 +1,7 @@
+/* 09_Flexbox/style.css */
+body{font-family:system-ui;padding:18px;background:#fff}
+.demo{padding:12px;margin:8px 0;border-radius:8px;background:#f8fafc}
+.flex-row{display:flex;gap:8px}
+.item{background:#e2e8f0;padding:12px;border-radius:6px;min-width:60px;text-align:center}
+.flex-center{display:flex;align-items:center;justify-content:center;height:120px}
+.flex-gap{display:flex;gap:16px;align-items:center}

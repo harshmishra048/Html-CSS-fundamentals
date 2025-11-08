@@ -1,0 +1,26 @@
+/* 01_Selectors/style.css
+Demonstrates many selector types and specificity
+*/
+*{box-sizing:border-box}
+body{font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;padding:18px;background:#f4f6f8;color:#222}
+#main-title{font-size:1.6rem;margin-bottom:8px}
+nav ul{list-style:none;padding:0;display:flex;gap:8px}
+nav a{text-decoration:none;padding:6px 8px;border-radius:6px;background:#fff;border:1px solid #e2e6ea}
+.card{background:#fff;padding:12px;border-radius:8px;margin:12px 0;border:1px solid #e8ecef}
+/* Type selector */
+p{line-height:1.5}
+/* Class selector */
+.note{color:#3b82f6;font-weight:600}
+/* ID selector */
+#id{border-left:4px solid #10b981;padding-left:10px}
+/* Descendant and child */
+nav ul li a{color:#1f2937}
+/* Adjacent sibling */
+h2 + p{margin-top:6px;color:#555}
+/* Attribute selector */
+input[type="text"]{padding:8px;border:1px solid #cbd5e1;border-radius:6px}
+/* Pseudo-class and element */
+a[href*="mailto:"]:hover{opacity:0.85}
+blockquote::before{content:'“'}
+/* Specificity example */
+#main-title.special, #main-title.special + .card{}

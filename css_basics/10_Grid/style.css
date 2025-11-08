@@ -1,0 +1,6 @@
+/* 10_Grid/style.css */
+body{font-family:system-ui;padding:18px;background:#fff}
+.demo{padding:12px;margin:8px 0;border-radius:8px;background:#f8fafc}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.g{background:#e6f2ff;padding:16px;border-radius:6px;text-align:center}
+.grid-template{display:grid;grid-template-columns:200px 1fr;gap:8px}

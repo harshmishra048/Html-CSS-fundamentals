@@ -1,0 +1,8 @@
+/* 04_Borders/style.css */
+body{font-family:system-ui;padding:18px;background:#fff}
+.demo{padding:16px;margin:10px 0;border-radius:8px}
+.simple-border{border:2px solid #ddd}
+.side-border{border-top:3px dashed #0a74da;border-left:6px double #f4a261;padding:12px}
+.round{width:120px;height:120px;border-radius:50%;background:#0ea5a4;color:#042;display:flex;align-items:center;justify-content:center}
+.elevated{box-shadow:0 6px 14px rgba(2,6,23,0.08);background:#fff}
+.fancy{border:10px solid transparent;border-image-source:linear-gradient(45deg,#f72585,#7209b7);border-image-slice:1;padding:12px}

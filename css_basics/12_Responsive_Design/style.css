@@ -1,0 +1,6 @@
+/* 12_Responsive_Design/style.css */
+body{font-family:system-ui;padding:18px;background:#fff}
+.container{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.col{background:#eaf6ff;padding:18px;border-radius:8px;text-align:center}
+@media (max-width:800px){.container{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.container{grid-template-columns:1fr}}
